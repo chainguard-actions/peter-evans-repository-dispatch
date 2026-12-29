@@ -1,6 +1,16 @@
 {
   "owner": "peter-evans",
   "repo": "repository-dispatch",
-  "version": "",
-  "url": "https://github.com/peter-evans/repository-dispatch"
+  "version": "v4.0.2",
+  "commit_sha": "3f40440ec41d4ddbb8d5547227de8c83cd0ca85d",
+  "url": "https://github.com/peter-evans/repository-dispatch",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/peter-evans/repository-dispatch/v4.0.2/sha256-6c9dbdb4ecc6f5571f9997be3ec0b525b856515e51a34d458688763b24066a49.tar.gz",
+    "sha256": "6c9dbdb4ecc6f5571f9997be3ec0b525b856515e51a34d458688763b24066a49",
+    "size_bytes": 306133
+  }
 }
